@@ -1,0 +1,91 @@
+﻿<resources>
+    <string name="app_name">SmartNearby</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Connectez-vous pour continuer.</string>
+    <string name="login_google">Se connecter avec Google</string>
+    <string name="retry">Réessayer</string>
+    <string name="loading">Chargement</string>
+    <string name="loading_app">Préparation de SmartNearby</string>
+
+    <string name="home_title">SmartNearby</string>
+    <string name="home_subtitle">Trouvez rapidement les services proches de votre position.</string>
+    <string name="home_find_service">Trouver un service proche</string>
+    <string name="quick_categories">Catégories rapides</string>
+
+    <string name="map">Carte</string>
+    <string name="search">Recherche</string>
+    <string name="favorites">Favoris</string>
+    <string name="settings">Paramètres</string>
+    <string name="details">Détails</string>
+    <string name="nearby_map">Carte des services proches</string>
+    <string name="recenter">Recentrer</string>
+    <string name="search_around_me">Rechercher autour de moi</string>
+    <string name="open_now">Ouvert maintenant</string>
+    <string name="allow_location">Autoriser la localisation</string>
+    <string name="gps_disabled">Le GPS est désactivé.</string>
+    <string name="loading_location">Récupération de la position</string>
+    <string name="searching_nearby_places">Recherche des services proches</string>
+    <string name="your_location">Votre position</string>
+
+    <string name="search_title">Recherche</string>
+    <string name="search_field_label">Service ou mot-clé</string>
+    <string name="search_nearby">Rechercher à proximité</string>
+    <string name="max_distance_km">Distance max : %1$d km</string>
+    <string name="search_empty_initial">Recherchez les services proches de votre position actuelle.</string>
+    <string name="search_empty_results">Aucun service trouvé avec ces filtres.</string>
+    <string name="loading_search">Recherche des services proches</string>
+    <string name="all_categories">Tout</string>
+
+    <string name="service_details_title">Détails du service</string>
+    <string name="loading_service">Chargement du service</string>
+    <string name="back">Retour</string>
+    <string name="category_label">Catégorie</string>
+    <string name="address_label">Adresse</string>
+    <string name="distance_label">Distance</string>
+    <string name="rating_label">Note</string>
+    <string name="status_label">Statut</string>
+    <string name="address_unavailable">Adresse indisponible</string>
+    <string name="distance_unavailable">Distance indisponible</string>
+    <string name="rating_unavailable">Note indisponible</string>
+    <string name="opening_hours_unavailable">Horaires indisponibles</string>
+    <string name="unavailable">Indisponible</string>
+    <string name="closed">Fermé</string>
+    <string name="add_favorite">Ajouter aux favoris</string>
+    <string name="remove_favorite">Retirer des favoris</string>
+    <string name="directions">Itinéraire</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_meters_away">%1$d m</string>
+    <string name="rating_value">Note : %1$.1f</string>
+
+    <string name="favorites_title">Favoris</string>
+    <string name="loading_favorites">Chargement des favoris</string>
+    <string name="favorites_empty">Aucun service favori pour le moment.</string>
+    <string name="remove">Supprimer</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="loading_settings">Chargement des paramètres</string>
+    <string name="no_email_available">Aucun email disponible</string>
+    <string name="preferences">Préférences</string>
+    <string name="language_french">Français</string>
+    <string name="language_english">Anglais</string>
+    <string name="dark_theme_preference">Préférence thème sombre</string>
+    <string name="default_radius_km">Rayon par défaut : %1$d km</string>
+    <string name="sign_out">Déconnexion</string>
+
+    <string name="category_health">Santé</string>
+    <string name="category_pharmacy">Pharmacie</string>
+    <string name="category_hospital">Hôpital</string>
+    <string name="category_restaurant">Restaurant</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_shopping">Commerces</string>
+    <string name="category_gas_station">Station-service</string>
+    <string name="category_bank">Banque</string>
+    <string name="category_atm">ATM</string>
+    <string name="category_other">Autre</string>
+    <string name="category_pharmacies">Pharmacies</string>
+    <string name="category_hospitals">Hôpitaux</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_banks_atm">Banques / ATM</string>
+    <string name="category_gas_stations">Stations-service</string>
+</resources>

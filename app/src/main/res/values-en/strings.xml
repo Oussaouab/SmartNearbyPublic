@@ -1,0 +1,91 @@
+﻿<resources>
+    <string name="app_name">SmartNearby</string>
+
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Sign in to continue.</string>
+    <string name="login_google">Sign in with Google</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading</string>
+    <string name="loading_app">Preparing SmartNearby</string>
+
+    <string name="home_title">SmartNearby</string>
+    <string name="home_subtitle">Find nearby services quickly from your current location.</string>
+    <string name="home_find_service">Find a service nearby</string>
+    <string name="quick_categories">Quick categories</string>
+
+    <string name="map">Map</string>
+    <string name="search">Search</string>
+    <string name="favorites">Favorites</string>
+    <string name="settings">Settings</string>
+    <string name="details">Details</string>
+    <string name="nearby_map">Nearby map</string>
+    <string name="recenter">Recenter</string>
+    <string name="search_around_me">Search around me</string>
+    <string name="open_now">Open now</string>
+    <string name="allow_location">Allow location</string>
+    <string name="gps_disabled">GPS is disabled.</string>
+    <string name="loading_location">Loading location</string>
+    <string name="searching_nearby_places">Searching nearby places</string>
+    <string name="your_location">Your location</string>
+
+    <string name="search_title">Search</string>
+    <string name="search_field_label">Service or keyword</string>
+    <string name="search_nearby">Search nearby</string>
+    <string name="max_distance_km">Max distance: %1$d km</string>
+    <string name="search_empty_initial">Search for nearby services around your current location.</string>
+    <string name="search_empty_results">No services found for these filters.</string>
+    <string name="loading_search">Searching nearby services</string>
+    <string name="all_categories">All</string>
+
+    <string name="service_details_title">Service details</string>
+    <string name="loading_service">Loading service</string>
+    <string name="back">Back</string>
+    <string name="category_label">Category</string>
+    <string name="address_label">Address</string>
+    <string name="distance_label">Distance</string>
+    <string name="rating_label">Rating</string>
+    <string name="status_label">Status</string>
+    <string name="address_unavailable">Address unavailable</string>
+    <string name="distance_unavailable">Distance unavailable</string>
+    <string name="rating_unavailable">Rating unavailable</string>
+    <string name="opening_hours_unavailable">Opening hours unavailable</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="closed">Closed</string>
+    <string name="add_favorite">Add favorite</string>
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="directions">Directions</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_meters_away">%1$d m away</string>
+    <string name="rating_value">Rating: %1$.1f</string>
+
+    <string name="favorites_title">Favorites</string>
+    <string name="loading_favorites">Loading favorites</string>
+    <string name="favorites_empty">No favorite services yet.</string>
+    <string name="remove">Remove</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="loading_settings">Loading settings</string>
+    <string name="no_email_available">No email available</string>
+    <string name="preferences">Preferences</string>
+    <string name="language_french">French</string>
+    <string name="language_english">English</string>
+    <string name="dark_theme_preference">Dark theme preference</string>
+    <string name="default_radius_km">Default radius: %1$d km</string>
+    <string name="sign_out">Sign out</string>
+
+    <string name="category_health">Health</string>
+    <string name="category_pharmacy">Pharmacy</string>
+    <string name="category_hospital">Hospital</string>
+    <string name="category_restaurant">Restaurant</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_gas_station">Gas station</string>
+    <string name="category_bank">Bank</string>
+    <string name="category_atm">ATM</string>
+    <string name="category_other">Other</string>
+    <string name="category_pharmacies">Pharmacies</string>
+    <string name="category_hospitals">Hospitals</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_banks_atm">Banks / ATM</string>
+    <string name="category_gas_stations">Gas stations</string>
+</resources>

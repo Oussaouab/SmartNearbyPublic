@@ -1,0 +1,59 @@
+﻿*.iml
+.gradle/
+/local.properties
+local.properties
+*.local
+.env
+.env.*
+!*.env.example
+
+# Firebase / Google services
+google-services.json
+GoogleService-Info.plist
+
+# Android signing
+*.jks
+*.keystore
+*.p12
+*.pem
+*.der
+keystore.properties
+signing.properties
+
+# Build outputs
+/build
+build/
+*.apk
+*.aab
+*.apks
+/captures
+captures/
+.externalNativeBuild
+.cxx
+
+# Android Studio / IntelliJ local files
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/planningMode.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+.kotlin/
+.agents/
+
